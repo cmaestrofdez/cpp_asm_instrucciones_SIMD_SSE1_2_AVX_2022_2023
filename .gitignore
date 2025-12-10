@@ -142,6 +142,7 @@ StyleCopReport.xml
 *.svclog
 *.scc
 
+*.filters
 # Chutzpah Test files
 _Chutzpah*
 
