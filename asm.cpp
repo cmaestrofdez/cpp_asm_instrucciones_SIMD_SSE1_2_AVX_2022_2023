@@ -1,5 +1,21 @@
 // asm.cpp : This file contains the 'main' function. Program execution begins and ends there.
 // 
+// Copyright (C) 2025 cmf
+// 
+// This file is part of cpp_asm_instrucciones_SIMD_SSE1_2_AVX_2022_2023.
+// 
+// cpp_asm_instrucciones_SIMD_SSE1_2_AVX_2022_2023 is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+// 
+// cpp_asm_instrucciones_SIMD_SSE1_2_AVX_2022_2023 is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+// 
+// You should have received a copy of the GNU General Public License
+// along with cpp_asm_instrucciones_SIMD_SSE1_2_AVX_2022_2023.  If not, see <https://www.gnu.org/licenses/>.
 #include "asm.h"
 
 
@@ -457,7 +473,7 @@ void inner_main() {
                 using tile = typename std::tuple<uint32_t, uint32_t, uint32_t, uint32_t >;
                 std::vector<tile>  tilesvec =  test_simple3::tiles_generate(w, h, 8, 8);
                 std::vector<BinInfo<test_simple3::triangles_align32>> binnes = test_simple3::main_generate1(v,tilesvec, w, h, 8, 8);
-             /*   mañana tengo que hacer probar esto y tb lo del punto fijo.
+             /*   maï¿½ana tengo que hacer probar esto y tb lo del punto fijo.
                     comienzo a repasar el asm. empizo con lo del
                      asm ::funEdge_int
                     asm ::funEdge see _f128 
@@ -689,7 +705,7 @@ int main()
  //     //  ex_mat4x4_vec(*matrix_column, vec, vecres);
  //       std::cout << "Hello World!\n";
  //   }
-   /* mañana lo mismo, pero con 256... , para esto tengo que transformar{ 1.f,5.f, 9.f ,13.f } en double !*/
+   /* maï¿½ana lo mismo, pero con 256... , para esto tengo que transformar{ 1.f,5.f, 9.f ,13.f } en double !*/
      
    /* alignas(32) uint8_t  rgbs[32] = {
         
